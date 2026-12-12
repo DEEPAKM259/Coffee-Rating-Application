@@ -38,15 +38,6 @@ python -m unittest -v
 
 ![Coffee Club voting page](screenshot.svg)
 
-## Publish on GitHub
+AUTHOR : DEEAPK.M
 
-Create a **public** repository on GitHub, then push this folder:
 
-```powershell
-git init
-git add app.py index.html test_app.py README.md screenshot.svg .gitignore
-git commit -m "Build Coffee Club voting app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/coffee-club.git
-git push -u origin main
-```
